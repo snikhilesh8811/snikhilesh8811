@@ -217,15 +217,15 @@ My technical exploration includes integrating artificial intelligence capabiliti
 <img src="https://streak-stats.demolab.com?user=snikhilesh8811&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
-
 ### GitHub Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=snikhilesh8811&theme=tokyo-night&hide_border=true" width="100%" />
+<a href="https://github.com/snikhilesh8811">
+<img src="https://ghchart.rshah.org/2f81f7/snikhilesh8811" alt="Sathya Nikhilesh GitHub Contribution Graph" width="100%" />
+</a>
 
 </div>
-
 ---
 
 ## Professional Development
