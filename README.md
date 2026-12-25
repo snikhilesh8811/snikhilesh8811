@@ -20,9 +20,7 @@ Building scalable software systems. Solving engineering problems. Developing rel
 
 </div>
 
-
 ---
-
 ## About
 
 I'm a third-year Computer Science and Engineering undergraduate at **Koneru Lakshmaiah Education Foundation (KLU)** with a strong academic foundation and an interest in software engineering, backend development and cloud technologies.
