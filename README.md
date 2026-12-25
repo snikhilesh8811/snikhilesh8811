@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101B35,100:244A91&height=180&section=header&text=SATHYA%20NIKHILESH&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%7C%20BACKEND%20SYSTEMS%20%7C%20CLOUD%20%26%20AI&descSize=13&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,100:244A91&height=200&section=header&text=SATHYA%20NIKHILESH&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20BACKEND%20SYSTEMS%20%7C%20CLOUD%20%26%20AI&descSize=14&descAlignY=60" width="100%" alt="Sathya Nikhilesh - Software Engineering" />
 
 ### Software Engineering | Backend Engineering | Full Stack Development
 
@@ -180,8 +180,6 @@ Projects demonstrating practical engineering across full-stack development, back
 - Implemented responsive layouts and interactive web interfaces.
 
 ### 04. Smart Mobile Monitoring System
-
-**Project:** Smart Mobile Monitoring System
 
 - Developed an academic project focused on mobile monitoring functionality.
 - Explore the project repository for implementation details.
