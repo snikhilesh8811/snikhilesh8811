@@ -1,8 +1,6 @@
-# Hi, I'm Sathya Nikhilesh 👋
+ <div align="center">
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101B35,100:244A91&height=200&section=header&text=SATHYA%20NIKHILESH&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20BACKEND%20SYSTEMS%20%7C%20CLOUD%20%26%20AI&descSize=14&descAlignY=60" width="100%" alt="Sathya Nikhilesh - Software Engineering" />
+# SURAPANENI SATHYA NIKHILESH 👋
 
 ### Software Engineering | Backend Engineering | Full Stack Development
 
@@ -21,6 +19,10 @@ Building scalable software systems. Solving engineering problems. Developing rel
 </a>
 
 </div>
+
+---
+
+## About
 
 ---
 
