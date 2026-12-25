@@ -1,6 +1,6 @@
  <div align="center">
 
-# SURAPANENI SATHYA NIKHILESH 👋
+# SURAPANENI SATHYA NIKHILESH
 
 ### Software Engineering | Backend Engineering | Full Stack Development
 
