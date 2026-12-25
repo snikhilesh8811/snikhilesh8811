@@ -20,9 +20,6 @@ Building scalable software systems. Solving engineering problems. Developing rel
 
 </div>
 
----
-
-## About
 
 ---
 
